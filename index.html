@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Коллекция игрушек Labubu Style</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root{
+      --bg-main: #f6f8ff;
+      --bg-soft: #eef3ff;
+      --accent-pink:#ff9ecb;
+      --accent-blue:#8fd3ff;
+      --accent-green:#9ff0c1;
+      --text-dark:#2b2b2b;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, var(--bg-main), var(--bg-soft));
+      color:var(--text-dark);
+    }
+
+    header{
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      max-width:700px;
+      margin:0 auto;
+      font-size:18px;
+    }
+
+    section{
+      padding:60px 20px;
+      max-width:1200px;
+      margin:0 auto;
+    }
+
+    .toys{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .toy{
+      background:white;
+      border-radius:24px;
+      padding:24px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .toy::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.3) 0 10px, transparent 10px 20px);
+      opacity:0.4;
+      pointer-events:none;
+    }
+
+    .toy svg{
+      width:100%;
+      height:220px;
+    }
+
+    .toy h3{
+      margin:15px 0 5px;
+      font-size:26px;
+    }
+
+    .toy span{
+      font-weight:bold;
+    }
+
+    .mia{border-top:8px solid var(--accent-pink)}
+    .kali{border-top:8px solid var(--accent-blue)}
+    .tekna{border-top:8px solid var(--accent-green)}
+
+    .details{
+      margin-top:10px;
+      font-size:15px;
+      line-height:1.6;
+    }
+
+    .sketchbook{
+      background:#ffffffcc;
+      border-radius:30px;
+      padding:40px;
+    }
+
+    .sketch-grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+      gap:20px;
+      margin-top:30px;
+    }
+
+    .sketch{
+      background:#f9fbff;
+      border-radius:16px;
+      padding:20px;
+      text-align:center;
+      font-size:14px;
+      box-shadow: inset 0 0 0 2px #e0e7ff;
+    }
+
+    footer{
+      background:#eef2ff;
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    footer p{
+      margin:6px 0;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Авторская коллекция игрушек</h1>
+  <p>Игрушки в стиле Labubu, но в новом оформлении — с характером, профессией и мечтами</p>
+</header>
+
+<section>
+  <h2>Первая коллекция</h2>
+  <div class="toys">
+
+    <div class="toy mia">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="90" r="55" fill="#ff9ecb" />
+        <rect x="70" y="140" width="60" height="40" rx="20" fill="#ffd6e8" />
+        <circle cx="80" cy="80" r="6" fill="#000" />
+        <circle cx="120" cy="80" r="6" fill="#000" />
+        <rect x="90" y="100" width="20" height="10" rx="5" fill="#000" />
+        <rect x="130" y="110" width="25" height="8" rx="4" fill="#333" />
+      </svg>
+      <h3>Мия</h3>
+      <span>Писатель</span>
+      <div class="details">
+        Фирменные предметы: ручка и письмо ✉️<br>
+        Мия — тот самый автор, у которого внезапно появилась идея нового произведения.
+        Узор вдохновения мягко проходит по телу игрушки, словно строки текста.
+      </div>
+    </div>
+
+    <div class="toy kali">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="90" r="55" fill="#8fd3ff" />
+        <rect x="70" y="140" width="60" height="40" rx="20" fill="#dff4ff" />
+        <circle cx="80" cy="80" r="6" fill="#000" />
+        <circle cx="120" cy="80" r="6" fill="#000" />
+        <circle cx="100" cy="105" r="5" fill="#ff6fa1" />
+        <rect x="135" y="105" width="15" height="15" rx="4" fill="#ffb6d9" />
+      </svg>
+      <h3>Кали</h3>
+      <span>Будущий создатель косметики</span>
+      <div class="details">
+        Фирменные предметы: косметика 💄<br>
+        Кали любит краситься и экспериментировать с цветами.
+        В будущем она создаст собственную косметическую линейку.
+      </div>
+    </div>
+
+    <div class="toy tekna">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="90" r="55" fill="#9ff0c1" />
+        <rect x="70" y="140" width="60" height="40" rx="20" fill="#dbffe9" />
+        <circle cx="80" cy="80" r="6" fill="#000" />
+        <circle cx="120" cy="80" r="6" fill="#000" />
+        <path d="M80 105 Q100 115 120 105" stroke="#000" fill="none" stroke-width="3" />
+        <rect x="60" y="115" width="20" height="10" rx="3" fill="#444" />
+      </svg>
+      <h3>Текна</h3>
+      <span>Дизайнер</span>
+      <div class="details">
+        Фирменные предметы: инструменты дизайна ✏️📐<br>
+        Текна трудится не покладая рук и генерирует десятки идей каждый день.
+        Геометрические узоры подчёркивают его мышление.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="sketchbook">
+  <h2>Скетчбук</h2>
+  <p>Игрушки в разных движениях и состояниях</p>
+
+  <div class="sketch-grid">
+    <div class="sketch">Сидит и думает</div>
+    <div class="sketch">Читает книгу</div>
+    <div class="sketch">Изучает идеи</div>
+    <div class="sketch">Создаёт проект</div>
+    <div class="sketch">Танцует от радости</div>
+    <div class="sketch">Пишет заметки</div>
+  </div>
+</section>
+
+<section>
+  <h2>Вторая коллекция — магнитные игрушки</h2>
+  <p>Объёмные игрушки на магнитах, примагниченные к холодильнику. Они читают, изучают и создают прямо у вас дома.</p>
+
+  <div class="toys">
+    <div class="toy mia">Мия читает письмо на холодильнике 📖🧲</div>
+    <div class="toy kali">Кали изучает формулы косметики 🧴🧲</div>
+    <div class="toy tekna">Текна проектирует идеи 🧠🧲</div>
+  </div>
+</section>
+
+<footer>
+  <p>📞 +996 554 701 570</p>
+  <p>Telegram: @Nurjamal11111</p>
+  <p>Email: nurzhamal.2509.kg@gmail.com</p>
+</footer>
+
+</body>
+</html>
